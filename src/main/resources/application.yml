@@ -1,4 +1,14 @@
+
+server:
+  port : 9200
+
 spring:
   application:
     name: mongoDB
-    port : 9200
+    
+##CONNESSIONE AL DB MONGO
+  data:
+    mongodb:
+      host: localhost
+      port : 27012
+      database : playRoom   
